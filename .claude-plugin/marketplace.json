@@ -1,0 +1,12 @@
+{
+  "name": "clicklevels",
+  "description": "Click Levels skills for AI agents.",
+  "owner": { "name": "Click Levels" },
+  "plugins": [
+    {
+      "name": "click-levels",
+      "source": "./",
+      "description": "Work well in a Click Levels CRM through its MCP server."
+    }
+  ]
+}
