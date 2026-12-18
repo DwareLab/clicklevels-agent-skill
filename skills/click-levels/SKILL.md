@@ -1,6 +1,6 @@
 ---
 name: click-levels
-description: Work in a Click Levels CRM through its MCP server. Use whenever the Click Levels tools are connected (tools such as get_guide, list_contacts, search_contacts, create_site, create_workflow, list_clients or agency_api_request), or when the user asks you to do something in their Click Levels CRM or agency account: contacts, deals, conversations, calendars and bookings, invoices and payments, the store, email and SMS campaigns, forms, websites and funnels, workflows, reports, or client sub-accounts.
+description: "Work in a Click Levels CRM through its MCP server. Use whenever the Click Levels tools are connected (tools such as get_guide, list_contacts, search_contacts, create_site, create_workflow, list_clients or agency_api_request), or when the user asks you to do something in their Click Levels CRM or agency account: contacts, deals, conversations, calendars and bookings, invoices and payments, the store, email and SMS campaigns, forms, websites and funnels, workflows, reports, or client sub-accounts."
 ---
 
 # Click Levels CRM
